@@ -18,7 +18,7 @@ body {
 }
 
 h1, h2, h3, h4 {
-    color: #0e3f50;
+    color: #3e5c68;
 }
 
 h2 {
@@ -29,7 +29,7 @@ h2 {
 
 .section-subtitle {
     text-align: center;
-    color: #939191;
+    color: #514e4e;
     font-size: 1.1rem;
     margin-bottom: 40px;
 }
@@ -191,7 +191,9 @@ nav a:hover {
 
 .hero-content p {
     font-size: 1.1rem;
-    color: #555;
+    color: #011b3d;
+    font-weight: 500;/*Added: sharpens text clarity over background*/
+    line-height: 1.2;
     margin-bottom: 30px;
 }
 
